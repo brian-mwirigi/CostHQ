@@ -289,7 +289,7 @@ Options:
 
 ## OpenClaw Skill
 
-costhq ships as an [OpenClaw](https://openclaw.ai) skill. The skill is at [Codesession](https://clawhub.ai/brian-mwirigi/costhq) Three commands to get started:
+costhq ships as an [OpenClaw](https://openclaw.ai) skill. The skill is at [CostHQ](https://clawhub.ai/brian-mwirigi/costhq). Three commands to get started:
 
 ```bash
 npm install -g costhq   # 1. Install the CLI
